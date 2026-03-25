@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Науковий проєкт: Синагоги Києва</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; } /* Плавний скрол */
+    </style>
+</head>
+<body>
+    
+
+    {% block content %}{% endblock %}
+
+    <footer style="text-align: center; padding: 80px 50px; background: #fdfaf5; color: #7d756d; border-top: 1px solid rgba(0,0,0,0.05);">
+        <p style="font-size: 0.9rem; letter-spacing: 1px;">Проєкт Шапошнікової Оріяни</p>
+        <p style="font-size: 0.9rem; letter-spacing: 1px;">Синагоги Києва</p>
+    </footer>
+</body>
+</html>
