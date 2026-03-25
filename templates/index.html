@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div id="scroll-progress"></div>
+
+<nav>
+    <div class="container">
+        <ul>
+            <li><a href="#rozenberg">Розенберга</a></li>
+            <li><a href="#halytska">Галицька</a></li>
+            <li><a href="#brodsky">Бродського</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="main-header">
+    <div class="container">
+        <h1 style="word-spacing: 40px; text-transform: uppercase;">СИНАГОГИ КИЄВА</h1>
+        <p class="subtitle">Архітектурна та культурна спадщина єврейської громади: історичне дослідження</p>
+    </div>
+</header>
+
+<div class="container">
+    <section id="rozenberg" class="academic-section">
+        <div class="section-content">
+            <div class="text-block">
+                <h2>1. Велика хоральна синагога (Подільська)</h2>
+                <p class="location"><strong>Адреса:</strong> вул. Щекавицька, 29</p>
+                <div class="historical-data">
+                    <p>Ця споруда є найстарішою з діючих синагог Києва. Зведена у 1894–1895 роках за проектом Миколи Горденіна на кошти купця Габріеля-Якова Розенберга. Оскільки в ті часи закон обмежував будівництво синагог, меценат подав проект як "особняк", що згодом був адаптований під релігійні потреби.</p>
+                    
+                    <p><strong>Архітектура та символізм:</strong> Будівля поєднує мавритарнський та неоруський стилі. У 1915 році її реконструював Валер'ян Риков, додавши внутрішнє оздоблення та оновивши фасад. Після революції, у 1929 році, будівлю відібрали та перетворили на клуб ремісників, проте під час окупації Києва нацистами тут була стайня, що стало символом приниження святині.</p>
+                    
+                    <p><strong>Цікавий факт:</strong> Це єдина синагога в місті, якій радянська влада дозволила відкритися одразу після звільнення Києва у 1945 році. До 2000-х років вона залишалася єдиним центром єврейського життя в українській столиці.</p>
+                </div>
+            </div>
+            <div class="image-grid grid-3">
+                <img src="{{ url_for('static', filename='img/роз1.jpg') }}" alt="Синагога Розенберга - фасад">
+                <img src="{{ url_for('static', filename='img/роз3.jpg') }}" alt="">
+                <img src="{{ url_for('static', filename='img/роз5.png') }}" alt="">
+                <img src="{{ url_for('static', filename='img/роз6.png') }}" alt="Сучасний стан будівлі">
+                <img src="{{ url_for('static', filename='img/роз7.png') }}" alt="">
+                <img src="{{ url_for('static', filename='img/роз4.jpg') }}" alt="Архітектурні деталі купола">
+            </div>
+        </div>
+    </section>
+
+    <section id="halytska" class="academic-section">
+        <div class="section-content">
+            <div class="text-block">
+                <h2>2. Галицька синагога (Бейс-Яаков)</h2>
+                <p class="location"><strong>Адреса:</strong> вул. Жилянська, 97</p>
+                <div class="historical-data">
+                    <p>На початку XX століття цей район називали «Арештантськими городами» (через річку Скоморох). Саме тут Галицьке єврейське товариство у 1909 році звернулося до влади з проханням звести молитовний будинок. Архітектор Федір Олтаржевський створив витончену двоповерхову будівлю в романському стилі.</p>
+                    
+                    <p><strong>Боротьба за існування:</strong> Будівництво завершили у 1910 році силами підрядника Якова Файбішенка. Проте радянська епоха була жорстокою: у 1929 році робітники залізничних майстерень (ГЕМ) організували збори, де сфабрикували голоси за передачу будівлі під їдальню. Попри підписи 750 вірян "проти", у 1930 році синагогу закрили. Десятиліттями вона стояла схована за парканом заводу «Транссигнал», втративши свій первісний вигляд.</p>
+                    
+                    <p><strong>Відродження:</strong> У 2001 році будівлю дивом повернули громаді. Після масштабної реставрації 2002–2004 років тут знову зазвучала молитва. Зараз тут працює освітній центр «Мідраша Ціоніт», який продовжує традиції єврейської інтелектуальної думки.</p>
+                </div>
+            </div>
+            <div class="image-grid grid-2">
+                <img src="{{ url_for('static', filename='img/гал1.jpg') }}" alt="Галицька синагога - вид з вулиці">
+                <img src="{{ url_for('static', filename='img/гал3.jpg') }}" alt="Інтер'єр">
+                <img src="{{ url_for('static', filename='img/гал2.jpg') }}" alt="">
+                <img src="{{ url_for('static', filename='img/гал4.jpg') }}" alt="і">
+            </div>
+        </div>
+    </section>
+
+    <section id="brodsky" class="academic-section">
+        <div class="section-content">
+            <div class="text-block">
+                <h2>3. Хоральна синагога Лазаря Бродського</h2>
+                <p class="location"><strong>Адреса:</strong> вул. Шота Руставелі, 13</p>
+                <div class="historical-data">
+                    <p>Це найвеличніша синагога Києва, зведена у 1898 році. Її будівництво було особистим проектом "цукрового короля" та філантропа Лазаря Бродського до його 50-річчя. Проект інженера Георгія Шлейфера вражав масштабом, а реалізацію довірили найкращій конторі Лева Гінзбурга.</p>
+                    
+                    <p><strong>Історична хитрість:</strong> Російське законодавство забороняло будувати синагоги в центральних частинах міст. Щоб обійти закон, Бродський та Шлейфер подали креслення як "пристосування приватного будинку під господарські потреби". Сенат дав дозвіл лише після особистого втручання впливових друзів мецената.</p>
+                    
+                    <p><strong>Трансформації:</strong> У 1926 році будівлю націоналізували, перетворивши на клуб кустарної промисловості, а пізніше — на Київський академічний театр ляльок. Унікальні інтер'єри були розділені перекриттями, а релігійний фасад змінено до невпізнаваності. Тільки у 1997 році ляльковий театр почав переїзд, а в 2000 році синагога знову відкрила свої двері як головний духовний центр єврейства України.</p>
+                </div>
+            </div>
+            <div class="image-grid grid-2">
+                <img src="{{ url_for('static', filename='img/бродського1.jpg') }}" alt="Синагога Бродського">
+                <img src="{{ url_for('static', filename='img/бродського4.jpg') }}" alt="Архівне фото">
+                <img src="{{ url_for('static', filename='img/бродського2.jpg') }}" alt="Деталі мавританського стилю">
+                <img src="{{ url_for('static', filename='img/бродського3.jpg') }}" alt="">
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="photoOverlay" class="photo-overlay">
+    <span class="overlay-close">&times;</span>
+    <img id="fullPhoto" src="" alt="Full view">
+    <div id="photoCaption"></div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const progressBar = document.getElementById('scroll-progress');
+    const overlay = document.getElementById('photoOverlay');
+    const fullPhoto = document.getElementById('fullPhoto');
+    const caption = document.getElementById('photoCaption');
+
+    // Лінія прогресу (ізюминка)
+    window.addEventListener('scroll', () => {
+        const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = (winScroll / height) * 100;
+        progressBar.style.width = scrolled + "%";
+    });
+
+    // Плавна навігація
+    document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+
+    // Lightbox Logic
+    document.querySelectorAll('.image-grid img').forEach(image => {
+        image.addEventListener('click', function() {
+            overlay.style.display = 'flex';
+            fullPhoto.src = this.src;
+            caption.innerText = this.alt;
+            document.body.style.overflow = 'hidden';
+        });
+    });
+
+    overlay.onclick = function() { 
+        overlay.style.display = 'none'; 
+        document.body.style.overflow = 'auto';
+    };
+});
+</script>
+{% endblock %}
